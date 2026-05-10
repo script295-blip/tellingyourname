@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>cyber 작명소</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_six@1.2/D2Coding.css"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <h1>CYBER<span>작명소</span></h1>
+
+      <section class="control">
+        <label class="field">
+          <span>성씨</span>
+          <input id="surnameInput" list="surnameOptions" type="text" value="김" autocomplete="off" />
+          <datalist id="surnameOptions">
+            <option value="김"></option>
+            <option value="이"></option>
+            <option value="박"></option>
+            <option value="최"></option>
+            <option value="정"></option>
+            <option value="강"></option>
+            <option value="조"></option>
+            <option value="윤"></option>
+            <option value="장"></option>
+            <option value="임"></option>
+            <option value="오"></option>
+            <option value="한"></option>
+            <option value="신"></option>
+            <option value="서"></option>
+            <option value="권"></option>
+            <option value="황"></option>
+            <option value="안"></option>
+            <option value="송"></option>
+            <option value="전"></option>
+            <option value="홍"></option>
+            <option value="유"></option>
+            <option value="고"></option>
+            <option value="문"></option>
+            <option value="양"></option>
+            <option value="손"></option>
+            <option value="배"></option>
+            <option value="백"></option>
+            <option value="허"></option>
+            <option value="남"></option>
+            <option value="심"></option>
+            <option value="노"></option>
+            <option value="하"></option>
+            <option value="곽"></option>
+            <option value="성"></option>
+            <option value="차"></option>
+            <option value="주"></option>
+            <option value="우"></option>
+            <option value="구"></option>
+            <option value="민"></option>
+            <option value="류"></option>
+            <option value="나"></option>
+            <option value="진"></option>
+            <option value="지"></option>
+            <option value="엄"></option>
+            <option value="채"></option>
+            <option value="원"></option>
+            <option value="천"></option>
+            <option value="방"></option>
+            <option value="공"></option>
+            <option value="현"></option>
+            <option value="함"></option>
+            <option value="변"></option>
+            <option value="염"></option>
+            <option value="여"></option>
+            <option value="추"></option>
+            <option value="도"></option>
+            <option value="소"></option>
+            <option value="석"></option>
+            <option value="선"></option>
+            <option value="설"></option>
+            <option value="마"></option>
+            <option value="길"></option>
+            <option value="연"></option>
+            <option value="위"></option>
+            <option value="표"></option>
+            <option value="명"></option>
+            <option value="기"></option>
+            <option value="반"></option>
+            <option value="왕"></option>
+            <option value="금"></option>
+            <option value="옥"></option>
+            <option value="육"></option>
+            <option value="인"></option>
+            <option value="맹"></option>
+            <option value="제"></option>
+            <option value="모"></option>
+            <option value="탁"></option>
+            <option value="국"></option>
+            <option value="어"></option>
+            <option value="은"></option>
+            <option value="편"></option>
+            <option value="용"></option>
+            <option value="예"></option>
+            <option value="경"></option>
+            <option value="봉"></option>
+            <option value="사"></option>
+            <option value="부"></option>
+            <option value="황보"></option>
+            <option value="가"></option>
+            <option value="복"></option>
+            <option value="태"></option>
+            <option value="목"></option>
+            <option value="형"></option>
+            <option value="계"></option>
+            <option value="피"></option>
+            <option value="두"></option>
+            <option value="감"></option>
+            <option value="동"></option>
+            <option value="호"></option>
+            <option value="제갈"></option>
+            <option value="음"></option>
+            <option value="빈"></option>
+            <option value="동방"></option>
+            <option value="사공"></option>
+            <option value="선우"></option>
+            <option value="독고"></option>
+            <option value="남궁"></option>
+            <option value="서문"></option>
+            <option value="소봉"></option>
+            <option value="장곡"></option>
+            <option value="강전"></option>
+            <option value="망절"></option>
+            <option value="황목"></option>
+            <option value="소정"></option>
+            <option value="장갈"></option>
+            <option value="견"></option>
+            <option value="내"></option>
+            <option value="미"></option>
+            <option value="승"></option>
+            <option value="간"></option>
+            <option value="시"></option>
+            <option value="상"></option>
+            <option value="팽"></option>
+            <option value="궁"></option>
+            <option value="대"></option>
+            <option value="빙"></option>
+            <option value="랑"></option>
+            <option value="평"></option>
+            <option value="종"></option>
+            <option value="초"></option>
+            <option value="해"></option>
+            <option value="판"></option>
+            <option value="단"></option>
+            <option value="옹"></option>
+            <option value="돈"></option>
+            <option value="삼"></option>
+            <option value="애"></option>
+            <option value="근"></option>
+            <option value="매"></option>
+            <option value="창"></option>
+            <option value="당"></option>
+            <option value="영"></option>
+            <option value="순"></option>
+            <option value="총"></option>
+            <option value="탄"></option>
+            <option value="포"></option>
+            <option value="학"></option>
+            <option value="궉"></option>
+            <option value="뇌"></option>
+            <option value="뢰"></option>
+          </datalist>
+        </label>
+
+        <label class="field">
+          <span>자녀 성별</span>
+          <select id="genderSelect">
+            <option value="female">여자</option>
+            <option value="male">남자</option>
+          </select>
+        </label>
+
+        <button id="pickButton" type="button">생성</button>
+      </section>
+
+      <section class="result">
+        <p class="result-label">RESULT</p>
+        <h2 id="resultName"></h2>
+        <p id="resultDescription"></p>
+        <button id="repickButton" class="secondary-button" type="button">다른 이름 추천 받기</button>
+      </section>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
